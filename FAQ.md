@@ -1,0 +1,4 @@
+Q: Normalization
+
+A: Normalization is very important for our model, from our reference papar "Fast and Deep Facial Deformations", it said that "we generate the
+training and test sets by sampling the rig parameters in each pose independently from a uniform distribution covering a user-specified range of values for each parameter. This random sampling method does not work when training the approximation models for the other character rigs due to a higher level of complexity in their mesh deformations.". I find that througt my experiment, if normalization is added, random sampling is still effective, and will increase 10 times accuracy.
